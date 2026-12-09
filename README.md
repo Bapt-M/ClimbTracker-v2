@@ -54,4 +54,4 @@ pnpm --filter @climbtracker/database db:push
 pnpm dev                        # API + web
 ```
 
-See [`DEVELOPMENT_PLAN.md`](DEVELOPMENT_PLAN.md) for the feature breakdown and [`LAUNCH_PLAN.md`](LAUNCH_PLAN.md) for the notification and native-app setup.
+See [`DEVELOPMENT_PLAN.md`](docs/DEVELOPMENT_PLAN.md) for the feature breakdown and [`LAUNCH_PLAN.md`](docs/LAUNCH_PLAN.md) for the notification and native-app setup.
